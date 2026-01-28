@@ -1,0 +1,52 @@
+#include<bits/stdc++.h>
+using namespace std;
+class Edge
+{
+    public:
+    int u,v,w;
+    Edge(int u,int v,int w)
+    {
+        this->u=u;
+        this->v=v;
+        this->w=w;
+    }
+};
+
+int main()
+{
+    int n;
+    cin>>n;
+    int mat[n][n];
+    vector<Edge>v[n];
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n; j++)
+        {
+            cin>>mat[i][j];
+        }
+        
+    }
+     for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n; j++)
+        {
+            if(mat[i][j]>0)
+            {
+                v[i].push_back(Edge{i,j,mat[i][j]});
+            }
+        }
+        
+    }
+
+     for (int i = 0; i < n; i++)
+    {
+       for(Edge ed:v[i])
+       {
+            cout<<ed.u<<" "<<ed.v<<" "<<ed.w<<endl;
+       }
+        
+    }
+    
+    
+    return 0;
+}

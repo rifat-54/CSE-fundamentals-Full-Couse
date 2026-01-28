@@ -1,0 +1,1 @@
+{"name":"Local: 2D_bfs","url":"e:\\Phitron\\Algorithm\\week 1\\2D_bfs.cpp","tests":[{"id":1725522189626,"input":"3 4\n.... \n....\n.... \n1 1","output":""},{"id":1725522726256,"input":"3 4\n1 1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\Algorithm\\week 1\\2D_bfs.cpp","group":"local","local":true}

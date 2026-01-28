@@ -1,0 +1,1 @@
+{"name":"Local: felt_sum_array","url":"e:\\Phitron\\Deta stracture\\modeul 1\\felt_sum_array.cpp","tests":[{"id":1718447353442,"input":"5\n1 2 3 4 5\n","output":"0 1 3 6 10"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\Deta stracture\\modeul 1\\felt_sum_array.cpp","group":"local","local":true}

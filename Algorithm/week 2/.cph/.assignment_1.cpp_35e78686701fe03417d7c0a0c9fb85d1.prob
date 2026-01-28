@@ -1,0 +1,1 @@
+{"name":"Local: assignment_1","url":"e:\\Phitron\\Algorithm\\week 2\\assignment_1.cpp","tests":[{"id":1726295129748,"input":"5 4\n..-.\n---.\n..-.\n--..\n....\n0 1\n3 2","output":"NO"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\Algorithm\\week 2\\assignment_1.cpp","group":"local","local":true}

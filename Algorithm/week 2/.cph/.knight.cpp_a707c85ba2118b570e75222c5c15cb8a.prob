@@ -1,0 +1,1 @@
+{"name":"Local: knight","url":"e:\\Phitron\\Algorithm\\week 2\\knight.cpp","tests":[{"id":1726250025733,"input":"3\na1 h8\na1 c2\nh8 c3\n","output":"6\n1\n4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\Algorithm\\week 2\\knight.cpp","group":"local","local":true}

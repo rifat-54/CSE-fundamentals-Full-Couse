@@ -1,0 +1,1 @@
+{"name":"Local: sorting","url":"e:\\Phitron\\2D array\\sorting.c","tests":[{"id":1715504119010,"input":"5\n2 0 5 4 7","output":"0 2 4 5 7\n2 0 5 4 7"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\2D array\\sorting.c","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: adj_to_edgelist","url":"e:\\Phitron\\Algorithm\\week 4 recap\\adj_to_edgelist.cpp","tests":[{"id":1727418645006,"input":"4 5\n0 1 10\n1 2 11\n2 3 12\n3 1 13\n3 2 12","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\Algorithm\\week 4 recap\\adj_to_edgelist.cpp","group":"local","local":true}

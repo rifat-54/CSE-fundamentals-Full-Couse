@@ -1,0 +1,1 @@
+{"name":"Local: ballman_ford","url":"e:\\Phitron\\Algorithm\\week 2\\ballman_ford.cpp","tests":[{"id":1726207878447,"input":"4 4\n0 2 5\n0 3 12\n2 1 2\n1 3 3 ","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\Algorithm\\week 2\\ballman_ford.cpp","group":"local","local":true}

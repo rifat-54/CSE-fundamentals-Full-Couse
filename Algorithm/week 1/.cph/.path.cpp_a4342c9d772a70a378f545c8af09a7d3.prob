@@ -1,0 +1,1 @@
+{"name":"Local: path","url":"e:\\Phitron\\Algorithm\\week 1\\path.cpp","tests":[{"id":1725364662330,"input":"6 8\n0 1\n1 2\n4 5\n1 5\n1 4\n0 2\n3 5\n2 3\n0 3","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\Algorithm\\week 1\\path.cpp","group":"local","local":true}

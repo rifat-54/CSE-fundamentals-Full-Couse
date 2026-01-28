@@ -1,0 +1,1 @@
+{"name":"Local: matrix_to_edge_weight","url":"e:\\Phitron\\Algorithm\\week 4 recap\\matrix_to_edge_weight.cpp","tests":[{"id":1727417111219,"input":"4\n0 10 0 0\n0 0 11 0 \n0 0 0 12\n0 13 12 0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\Algorithm\\week 4 recap\\matrix_to_edge_weight.cpp","group":"local","local":true}

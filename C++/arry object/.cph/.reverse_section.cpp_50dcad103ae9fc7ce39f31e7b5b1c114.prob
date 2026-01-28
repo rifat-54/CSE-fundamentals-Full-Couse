@@ -1,0 +1,1 @@
+{"name":"Local: reverse_section","url":"e:\\Phitron\\C++\\arry object\\reverse_section.cpp","tests":[{"id":1717515639910,"input":"3\nRakib 7 B 90\nSakib 10 A 85\nAhsan 9 C 36","output":"Rakib 7 C 90\nSakib 10 A 85\nAhsan 9 B 36"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\C++\\arry object\\reverse_section.cpp","group":"local","local":true}

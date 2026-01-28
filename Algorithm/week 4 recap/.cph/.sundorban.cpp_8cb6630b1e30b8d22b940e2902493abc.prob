@@ -1,0 +1,1 @@
+{"name":"Local: sundorban","url":"e:\\Phitron\\Algorithm\\week 4 recap\\sundorban.cpp","tests":[{"id":1727537193853,"input":"5\nS P P P P\nT P T P P\nT P P P P\nP T E T T\nP T P T T","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\Algorithm\\week 4 recap\\sundorban.cpp","group":"local","local":true}
